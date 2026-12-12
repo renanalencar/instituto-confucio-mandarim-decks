@@ -1,10 +1,10 @@
-# Confucio
+# Instituto Confúcio - Baralhos de Anki
 
-Baralhos de Anki para o curso de Mandarim Básico 1 (Instituto Confúcio).
+Baralhos de Anki para o curso de Mandarim do Instituto Confúcio - Universidade de Pernambuco.
 
 ## Conteúdo
 
-- `decks/Mandarim Básico 1 - BÁSICO 1BO Chinês (quiz).apkg`: revisão para a prova final em formato de quiz, com 83 notas e 166 cartões. Inclui múltipla escolha e digitação, com áudio gerado pelo Hyper TTS.
+- `decks/Mandarim Básico 1 - BÁSICO 1BO Chinês (quiz).apkg`: revisão do conteúdo final em formato de quiz, com 83 notas e 166 cartões. Inclui múltipla escolha e digitação, com áudio gerado pelo Hyper TTS.
 
 ## Como importar
 
