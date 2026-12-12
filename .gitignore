@@ -1,0 +1,14 @@
+# Memória de sessão local (não versionar)
+.remember/
+
+# Segredos e configurações locais
+.env
+.env.*
+*.secret
+*.key
+
+# Artefatos de sistema
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
